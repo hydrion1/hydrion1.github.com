@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amadeus"
+            "value": "Amadeus (4k)"
         },
         {
             "name": "Réalisateur(s)",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Date d'achat",
-            "value": "05/12/2024"
+            "value": "12/12/2026"
         },
         {
             "name": "Classement",
@@ -46,7 +46,7 @@
         },
         {
             "name": "Prix d'achat",
-            "value": "7.06 €"
+            "value": "25.20 €"
         },
         {
             "name": "Prêt",
@@ -58,7 +58,7 @@
         },
         {
             "name": "Etat",
-            "value": "Excellent"
+            "value": "Neuf sous emballage"
         },
         {
             "name": "Prix actuel",
@@ -106,7 +106,7 @@
         },
         {
             "name": "EAN",
-            "value": "5051889006329"
+            "value": "5051888276228"
         },
         {
             "name": "Format",
@@ -126,10 +126,10 @@
         },
         {
             "name": "Date de modification",
-            "value": "20/12/2024 20:21"
+            "value": "16/12/2026 22:47"
         }
     ],
-    "main_title": "Amadeus",
+    "main_title": "Amadeus (4k)",
     "sub_title": "Blu-Ray",
     "thumbnail_big": "db/2971_video/thumbnail_big",
     "thumbnail_mini": "db/2971_video/thumbnail_small"

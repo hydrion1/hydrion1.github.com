@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Chrom"
+            "value": "Amiibo 'Super Smash Bros' - Chrom 80"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "80"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "24/11/2023 21:51"
+            "value": "15/12/2026 18:38"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Chrom",
+    "sub_title": "Amiibo 'Super Smash Bros' - Chrom 80",
     "thumbnail_big": "db/1252_videogame/thumbnail_big",
     "thumbnail_mini": "db/1252_videogame/thumbnail_small"
 }

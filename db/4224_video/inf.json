@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "Le Smoking (The Tuxedo)"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "Kevin Donovan"
+        },
+        {
+            "name": "Genre",
+            "value": "Action, Comédie, Science Fiction"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "98"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Jackie Chan, Jennifer Love Hewitt, Jason Isaacs"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "25/12/2002"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "11/11/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "1"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "12.84 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Excellent"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "Jimmy Tong travaille comme chauffeur de taxi dans la grande ville de New York. Un jour, il a pour passager le millionnaire Clark Devlin, également agent secret. Ce dernier engage Jimmy comme chauffeur personnel à une condition : que celui-ci ne touche jamais à son smoking. Cela ne cause aucun problème à Jimmy.\n\nUne nuit, alors qu'il reconduit Clark chez lui, tous les deux sont soudainement attaqués. Le riche industriel, gravement blessé, demande à Jimmy de revêtir son smoking. Ce costume truffé de gadgets a été conçu par le gouvernement américain pour ses opérations clandestines et permet à celui qui l'endosse d'être doté d'une force extraordinaire.\n\nDès lors, la mission de Jimmy va être d'empêcher Diedrich Banning, un riche industriel mégalo, de contaminer l'eau du monde entier. Del Blaine, une nouvelle recrue, sera là pour l'épauler."
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "5053083234461"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "29/11/2026 12:55"
+        },
+        {
+            "name": "Date de modification",
+            "value": "29/11/2026 12:58"
+        }
+    ],
+    "main_title": "Le Smoking (The Tuxedo)",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4224_video/thumbnail_big",
+    "thumbnail_mini": "db/4224_video/thumbnail_small"
+}

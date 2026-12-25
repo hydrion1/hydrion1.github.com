@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "Tintin et le mystère de la toison d'or"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "Jean-Jacques Vierne"
+        },
+        {
+            "name": "Genre",
+            "value": "Aventure"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "104"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Jean-Pierre Talbot, Georges Wilson, Georges Loriot"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "06/12/1961"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "21/10/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "1"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "7.84 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Neuf sous emballage"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "Je lègue mon bateau \"La Toison d'or\" à mon vieux camarade, le capitaine Haddock. C'est sur cette phrase anodine, en apparence, que s'achève le testament de l'extravagant loup de mer Themistocle Paramelic, et que commence la mystèrieuse aventure du capitaine, de Tintin et de Milou."
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "3550460024476"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "28/10/2026 16:45"
+        },
+        {
+            "name": "Date de modification",
+            "value": "28/10/2026 16:53"
+        }
+    ],
+    "main_title": "Tintin et le mystère de la toison d'or",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4194_video/thumbnail_big",
+    "thumbnail_mini": "db/4194_video/thumbnail_small"
+}

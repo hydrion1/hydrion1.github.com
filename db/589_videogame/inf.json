@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Nintendo Amiibo Super Smash Bros : Falco"
+            "value": "Nintendo Amiibo Super Smash Bros : Falco 18"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "18"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "17/02/2022 20:35"
+            "value": "15/12/2026 18:42"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Nintendo Amiibo Super Smash Bros : Falco",
+    "sub_title": "Nintendo Amiibo Super Smash Bros : Falco 18",
     "thumbnail_big": "db/589_videogame/thumbnail_big",
     "thumbnail_mini": "db/589_videogame/thumbnail_small"
 }

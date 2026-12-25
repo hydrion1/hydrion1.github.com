@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros - Meta Knight"
+            "value": "Amiibo 'Super Smash Bros' - Meta Knight 29"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "29"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "06/09/2025 14:04"
+            "value": "15/12/2026 18:38"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros - Meta Knight",
+    "sub_title": "Amiibo 'Super Smash Bros' - Meta Knight 29",
     "thumbnail_big": "db/1361_videogame/thumbnail_big",
     "thumbnail_mini": "db/1361_videogame/thumbnail_small"
 }

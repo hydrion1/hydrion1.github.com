@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Ike"
+            "value": "Amiibo 'Super Smash Bros' - Ike 24"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "24"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "11/07/2022 23:08"
+            "value": "15/12/2026 18:39"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Ike",
+    "sub_title": "Amiibo 'Super Smash Bros' - Ike 24",
     "thumbnail_big": "db/971_videogame/thumbnail_big",
     "thumbnail_mini": "db/971_videogame/thumbnail_small"
 }

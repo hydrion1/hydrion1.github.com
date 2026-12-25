@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "Nuremberg (4k)"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "James Vanderbilt"
+        },
+        {
+            "name": "Genre",
+            "value": "Drame, Historique"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "148"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Rami Malek, Russell Crowe, Michael Shannon"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "28/01/2026"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "11/11/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "1"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "16.99 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Neuf sous emballage"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "1945. Il est temps d’instruire le procès du régime nazi à Nuremberg. Le psychiatre américain Douglas Kelley doit évaluer la santé mentale des dignitaires du IIIᵉ Reich. Face au manipulateur Hermann Göring, il se retrouve pris dans un rapport de force. S'ouvre alors un duel avec le mal absolu."
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "3512394014824"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "15/11/2026 21:56"
+        },
+        {
+            "name": "Date de modification",
+            "value": "15/11/2026 22:02"
+        }
+    ],
+    "main_title": "Nuremberg (4k)",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4217_video/thumbnail_big",
+    "thumbnail_mini": "db/4217_video/thumbnail_small"
+}

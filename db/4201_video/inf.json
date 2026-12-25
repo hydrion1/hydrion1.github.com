@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "La Disparition de Yuki Nagato"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "Édouard Molinaro"
+        },
+        {
+            "name": "Genre",
+            "value": "Anime"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "17"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Michel Serrault, Ugo Tognazzi, Marcel Bozzuffi"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "01/01/2015"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "21/10/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "2"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "8.86 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Neuf sous emballage"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "Yuki Nagato est une jeune fille timide. Élève au lycée Kita et présidente du club de littérature, elle passe son temps avec Ryôko, sa meilleure amie, et Kyon, dont elle est amoureuse. La série suit l'évolution de ses sentiments envers Kyon et quelques mystérieuses situations qu'elle rencontre...."
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "3700091029702"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "28/10/2026 16:46"
+        },
+        {
+            "name": "Date de modification",
+            "value": "28/10/2026 17:07"
+        }
+    ],
+    "main_title": "La Disparition de Yuki Nagato",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4201_video/thumbnail_big",
+    "thumbnail_mini": "db/4201_video/thumbnail_small"
+}

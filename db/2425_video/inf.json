@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Darker Than BLACK - L'intégrale (Edition Saphir)"
+            "value": "Darker Than BLACK - L'intégrale"
         },
         {
             "name": "Réalisateur(s)",
@@ -54,7 +54,7 @@
         },
         {
             "name": "Type de support",
-            "value": "Blu-Ray"
+            "value": "DVD"
         },
         {
             "name": "Etat",
@@ -74,7 +74,7 @@
         },
         {
             "name": "Commentaires",
-            "value": ""
+            "value": "A vendre"
         },
         {
             "name": "Autres infos",
@@ -126,11 +126,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "23/02/2024 18:29"
+            "value": "01/11/2026 20:50"
         }
     ],
-    "main_title": "Darker Than BLACK - L'intégrale (Edition Saphir)",
-    "sub_title": "Blu-Ray",
-    "thumbnail_big": "db/2425_video/thumbnail_big",
-    "thumbnail_mini": "db/2425_video/thumbnail_small"
+    "main_title": "Darker Than BLACK - L'intégrale",
+    "sub_title": "DVD",
+    "thumbnail_big": "",
+    "thumbnail_mini": ""
 }

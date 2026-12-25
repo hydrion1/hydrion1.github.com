@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Palutena"
+            "value": "Amiibo 'Super Smash Bros' - Palutena 38"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "38"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "06/06/2023 12:07"
+            "value": "15/12/2026 18:41"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Palutena",
+    "sub_title": "Amiibo 'Super Smash Bros' - Palutena 38",
     "thumbnail_big": "db/590_videogame/thumbnail_big",
     "thumbnail_mini": "db/590_videogame/thumbnail_small"
 }

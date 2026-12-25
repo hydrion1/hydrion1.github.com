@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros - Kirby"
+            "value": "Amiibo 'Super Smash Bros' - Kirby 11"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "11"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "06/09/2025 14:06"
+            "value": "15/12/2026 18:37"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros - Kirby",
+    "sub_title": "Amiibo 'Super Smash Bros' - Kirby 11",
     "thumbnail_big": "db/1362_videogame/thumbnail_big",
     "thumbnail_mini": "db/1362_videogame/thumbnail_small"
 }

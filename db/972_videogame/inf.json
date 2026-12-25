@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Ganondorf"
+            "value": "Amiibo 'Super Smash Bros' - Ganondorf 41"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "41"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "11/07/2022 23:04"
+            "value": "15/12/2026 18:39"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Ganondorf",
+    "sub_title": "Amiibo 'Super Smash Bros' - Ganondorf 41",
     "thumbnail_big": "db/972_videogame/thumbnail_big",
     "thumbnail_mini": "db/972_videogame/thumbnail_small"
 }

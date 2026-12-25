@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Robin"
+            "value": "Amiibo 'Super Smash Bros' - Robin 30"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "30"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "17/02/2022 20:35"
+            "value": "15/12/2026 18:42"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Robin",
+    "sub_title": "Amiibo 'Super Smash Bros' - Robin 30",
     "thumbnail_big": "db/593_videogame/thumbnail_big",
     "thumbnail_mini": "db/593_videogame/thumbnail_small"
 }

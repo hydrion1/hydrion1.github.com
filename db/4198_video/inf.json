@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "La Cage aux Folles"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "Édouard Molinaro"
+        },
+        {
+            "name": "Genre",
+            "value": "Comédie"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "103"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Ugo Tognazzi, Michel Serrault, Claire Maurier"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "25/10/1978"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "21/10/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "1"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "9.88 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Neuf sous emballage"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "En couple depuis vingt ans, Renato Baldi et Albin Mougeotte filent le grand amour, le premier en tant que directeur du cabaret La Cage aux folles, le second fréquemment sur scène dans les robes de Zaza Napoli. Une existence paisible malgré de fréquentes brouilles et embrouilles. Panique à bord lorsque Laurent, le fils de Renato, apprend à son père qu’il va se marier avec la fille de Simon Charrier, le numéro 2 d’un parti politique qui ne badine pas avec les bonnes moeurs. Comment arranger la rencontre des deux familles sans créer un tsunami ? La question se pose de toute urgence…"
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "3573310013086"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "28/10/2026 16:45"
+        },
+        {
+            "name": "Date de modification",
+            "value": "28/10/2026 16:58"
+        }
+    ],
+    "main_title": "La Cage aux Folles",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4198_video/thumbnail_big",
+    "thumbnail_mini": "db/4198_video/thumbnail_small"
+}

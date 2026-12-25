@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Link Toon"
+            "value": "Amiibo 'Super Smash Bros' - Link Toon 22"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "22"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "11/07/2022 23:02"
+            "value": "15/12/2026 18:40"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Link Toon",
+    "sub_title": "Amiibo 'Super Smash Bros' - Link Toon 22",
     "thumbnail_big": "db/970_videogame/thumbnail_big",
     "thumbnail_mini": "db/970_videogame/thumbnail_small"
 }

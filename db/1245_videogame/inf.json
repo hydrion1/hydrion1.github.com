@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Dracofeu"
+            "value": "Amiibo 'Super Smash Bros' - Dracofeu 33"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "33"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "17/11/2023 16:08"
+            "value": "15/12/2026 18:38"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Dracofeu",
+    "sub_title": "Amiibo 'Super Smash Bros' - Dracofeu 33",
     "thumbnail_big": "db/1245_videogame/thumbnail_big",
     "thumbnail_mini": "db/1245_videogame/thumbnail_small"
 }

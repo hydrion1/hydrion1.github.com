@@ -1,0 +1,136 @@
+{
+    "fields": [
+        {
+            "name": "Titre",
+            "value": "La Cage aux Folles II"
+        },
+        {
+            "name": "Réalisateur(s)",
+            "value": "Édouard Molinaro"
+        },
+        {
+            "name": "Genre",
+            "value": "Comédie"
+        },
+        {
+            "name": "Durée (min)",
+            "value": "99"
+        },
+        {
+            "name": "Acteurs",
+            "value": "Michel Serrault, Ugo Tognazzi, Marcel Bozzuffi"
+        },
+        {
+            "name": "Date de sortie (DVD)",
+            "value": "10/12/1980"
+        },
+        {
+            "name": "Date d'achat",
+            "value": "21/10/2026"
+        },
+        {
+            "name": "Classement",
+            "value": "0 %"
+        },
+        {
+            "name": "Zone",
+            "value": "2"
+        },
+        {
+            "name": "Code pegi",
+            "value": ""
+        },
+        {
+            "name": "Nombre de supports",
+            "value": "1"
+        },
+        {
+            "name": "Prix d'achat",
+            "value": "8.86 €"
+        },
+        {
+            "name": "Prêt",
+            "value": ""
+        },
+        {
+            "name": "Type de support",
+            "value": "Blu-Ray"
+        },
+        {
+            "name": "Etat",
+            "value": "Neuf sous emballage"
+        },
+        {
+            "name": "Prix actuel",
+            "value": ""
+        },
+        {
+            "name": "Souhaité",
+            "value": ""
+        },
+        {
+            "name": "Synopsis",
+            "value": "En prenant la ferme décision de tester son pouvoir de séduction à la terrasse d’un café, Zaza Napoli ne rencontre que des ennuis. Si un jeune homme l’aborde, c’est de manière cavalière, pour lui glisser dans la poche un microfilm, puis succomber à une fléchette empoisonnée. Un deuxième cadavre et la vedette du cabaret “La Cage aux folles” devient l’une des personnes les plus recherchées de France, à la fois traquée par la police et par des tueurs. Bien que protégés par quatre agents du contre-espionnage, Zaza et son compagnon Renato Baldi doivent impérativement se mettre au vert…"
+        },
+        {
+            "name": "Commentaires",
+            "value": ""
+        },
+        {
+            "name": "Autres infos",
+            "value": ""
+        },
+        {
+            "name": "Studio d'enregistrement",
+            "value": ""
+        },
+        {
+            "name": "Pays",
+            "value": ""
+        },
+        {
+            "name": "Langue(s)",
+            "value": ""
+        },
+        {
+            "name": "Sous-titres",
+            "value": ""
+        },
+        {
+            "name": "Son",
+            "value": ""
+        },
+        {
+            "name": "Ratio",
+            "value": ""
+        },
+        {
+            "name": "EAN",
+            "value": "3573310013109"
+        },
+        {
+            "name": "Format",
+            "value": ""
+        },
+        {
+            "name": "Visionné",
+            "value": ""
+        },
+        {
+            "name": "Producteur",
+            "value": ""
+        },
+        {
+            "name": "Date de création",
+            "value": "28/10/2026 16:45"
+        },
+        {
+            "name": "Date de modification",
+            "value": "28/10/2026 16:59"
+        }
+    ],
+    "main_title": "La Cage aux Folles II",
+    "sub_title": "Blu-Ray",
+    "thumbnail_big": "db/4199_video/thumbnail_big",
+    "thumbnail_mini": "db/4199_video/thumbnail_small"
+}

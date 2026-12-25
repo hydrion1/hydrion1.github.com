@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Banjo & Kazooie"
+            "value": "Amiibo 'Super Smash Bros' - Banjo & Kazooie 85"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "85"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "02/07/2022 11:10"
+            "value": "15/12/2026 18:40"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Banjo & Kazooie",
+    "sub_title": "Amiibo 'Super Smash Bros' - Banjo & Kazooie 85",
     "thumbnail_big": "db/964_videogame/thumbnail_big",
     "thumbnail_mini": "db/964_videogame/thumbnail_small"
 }

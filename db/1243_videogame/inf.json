@@ -2,7 +2,7 @@
     "fields": [
         {
             "name": "Titre",
-            "value": "Amiibo 'Super Smash Bros' - Sephiroth"
+            "value": "Amiibo 'Super Smash Bros' - Sephiroth 90"
         },
         {
             "name": "Console",
@@ -26,7 +26,7 @@
         },
         {
             "name": "Nombre de joueurs",
-            "value": ""
+            "value": "90"
         },
         {
             "name": "Etat",
@@ -90,11 +90,11 @@
         },
         {
             "name": "Date de modification",
-            "value": "17/11/2023 16:08"
+            "value": "15/12/2026 18:39"
         }
     ],
     "main_title": "Amiibo",
-    "sub_title": "Amiibo 'Super Smash Bros' - Sephiroth",
+    "sub_title": "Amiibo 'Super Smash Bros' - Sephiroth 90",
     "thumbnail_big": "db/1243_videogame/thumbnail_big",
     "thumbnail_mini": "db/1243_videogame/thumbnail_small"
 }
